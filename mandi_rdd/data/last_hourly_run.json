@@ -1,7 +1,7 @@
 {
-  "last_run_utc": "2026-12-03T19:52:35.928065+00:00",
+  "last_run_utc": "2026-12-04T10:25:13.866201+00:00",
   "outcome": "failure",
   "new_price_rows": 0,
-  "duration_s": 42.4,
-  "error": "<urlopen error timed out>"
+  "duration_s": 31.6,
+  "error": "<urlopen error [Errno 111] Connection refused>"
 }
