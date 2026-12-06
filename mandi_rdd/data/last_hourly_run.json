@@ -1,7 +1,7 @@
 {
-  "last_run_utc": "2026-12-05T19:28:51.173848+00:00",
+  "last_run_utc": "2026-12-06T01:10:15.689848+00:00",
   "outcome": "failure",
   "new_price_rows": 0,
-  "duration_s": 43.8,
+  "duration_s": 40.1,
   "error": "<urlopen error timed out>"
 }
