@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-16T23:49:33Z",
+  "generated_at": "2026-12-17T04:53:42Z",
   "overall": "healthy",
   "exit_code": 0,
   "min_prices": 1000000,
-  "latest_db_reference": 2009152,
+  "latest_db_reference": 2009392,
   "serving_latest": [
     "Vercel",
     "Northflank"
@@ -18,20 +18,20 @@
   "surfaces": {
     "Vercel": {
       "verdict": "LATEST",
-      "n_prices": 2009152,
+      "n_prices": 2009392,
       "http_status": 200,
       "kind": "api",
-      "note": "matches latest DB (2,009,152 rows)",
+      "note": "matches latest DB (2,009,392 rows)",
       "url": "https://test-mandi.vercel.app/health",
       "attempts": 1,
       "retried": false
     },
     "Northflank": {
       "verdict": "LATEST",
-      "n_prices": 2009152,
+      "n_prices": 2009392,
       "http_status": 200,
       "kind": "api",
-      "note": "matches latest DB (2,009,152 rows)",
+      "note": "matches latest DB (2,009,392 rows)",
       "url": "https://p01--mandiiq--zbvjrztgjqgw.code.run/health",
       "attempts": 1,
       "retried": false
@@ -57,7 +57,7 @@
       "retried": false
     }
   },
-  "table": "  Surface        | Verdict       |    n_prices | Notes\n  ---------------+---------------+-------------+-----------------------------\n  Vercel         | LATEST        |   2,009,152 | matches latest DB (2,009,152 rows)\n  Northflank     | LATEST        |   2,009,152 | matches latest DB (2,009,152 rows)\n  Streamlit      | UP (auth)     |           - | auth redirect \u2014 count unavailable\n  GitHub Pages   | UP (static)   |           - | HTTP 200 \u2014 no JSON count expected\n\n  Latest DB reference: 2,009,152 rows\n  Serving latest DB : Vercel, Northflank\n  Count unavailable : Streamlit, GitHub Pages",
+  "table": "  Surface        | Verdict       |    n_prices | Notes\n  ---------------+---------------+-------------+-----------------------------\n  Vercel         | LATEST        |   2,009,392 | matches latest DB (2,009,392 rows)\n  Northflank     | LATEST        |   2,009,392 | matches latest DB (2,009,392 rows)\n  Streamlit      | UP (auth)     |           - | auth redirect \u2014 count unavailable\n  GitHub Pages   | UP (static)   |           - | HTTP 200 \u2014 no JSON count expected\n\n  Latest DB reference: 2,009,392 rows\n  Serving latest DB : Vercel, Northflank\n  Count unavailable : Streamlit, GitHub Pages",
   "history": [
     {
       "generated_at": "2026-08-05T04:23:06Z",
@@ -420,5 +420,5 @@
       }
     }
   ],
-  "signature": "7ce3b3a1106733d0"
+  "signature": "83d199be401032a2"
 }
