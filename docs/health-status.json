@@ -1,16 +1,17 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-18T12:05:31Z",
-  "overall": "healthy",
-  "exit_code": 0,
+  "generated_at": "2026-12-18T21:43:11Z",
+  "overall": "unhealthy",
+  "exit_code": 1,
   "min_prices": 1000000,
-  "latest_db_reference": 2036322,
+  "latest_db_reference": 2042685,
   "serving_latest": [
-    "Vercel",
-    "Northflank"
+    "Vercel"
   ],
   "stale": [],
-  "down": [],
+  "down": [
+    "Northflank"
+  ],
   "count_unavailable": [
     "Streamlit",
     "GitHub Pages"
@@ -18,23 +19,23 @@
   "surfaces": {
     "Vercel": {
       "verdict": "LATEST",
-      "n_prices": 2036322,
+      "n_prices": 2042685,
       "http_status": 200,
       "kind": "api",
-      "note": "matches latest DB (2,036,322 rows)",
+      "note": "matches latest DB (2,042,685 rows)",
       "url": "https://test-mandi.vercel.app/health",
       "attempts": 1,
       "retried": false
     },
     "Northflank": {
-      "verdict": "LATEST",
-      "n_prices": 2036322,
-      "http_status": 200,
+      "verdict": "DOWN",
+      "n_prices": null,
+      "http_status": 503,
       "kind": "api",
-      "note": "matches latest DB (2,036,322 rows)",
+      "note": "HTTP 503: Service Unavailable (after 3 attempts) [retried 3x]",
       "url": "https://p01--mandiiq--zbvjrztgjqgw.code.run/health",
-      "attempts": 1,
-      "retried": false
+      "attempts": 3,
+      "retried": true
     },
     "Streamlit": {
       "verdict": "UP (auth)",
@@ -57,20 +58,8 @@
       "retried": false
     }
   },
-  "table": "  Surface        | Verdict       |    n_prices | Notes\n  ---------------+---------------+-------------+-----------------------------\n  Vercel         | LATEST        |   2,036,322 | matches latest DB (2,036,322 rows)\n  Northflank     | LATEST        |   2,036,322 | matches latest DB (2,036,322 rows)\n  Streamlit      | UP (auth)     |           - | auth redirect \u2014 count unavailable\n  GitHub Pages   | UP (static)   |           - | HTTP 200 \u2014 no JSON count expected\n\n  Latest DB reference: 2,036,322 rows\n  Serving latest DB : Vercel, Northflank\n  Count unavailable : Streamlit, GitHub Pages",
+  "table": "  Surface        | Verdict       |    n_prices | Notes\n  ---------------+---------------+-------------+-----------------------------\n  Vercel         | LATEST        |   2,042,685 | matches latest DB (2,042,685 rows)\n  Northflank     | DOWN          |           - | HTTP 503: Service Unavailable (after 3 attempts) [retried 3x]\n  Streamlit      | UP (auth)     |           - | auth redirect \u2014 count unavailable\n  GitHub Pages   | UP (static)   |           - | HTTP 200 \u2014 no JSON count expected\n\n  Latest DB reference: 2,042,685 rows\n  Serving latest DB : Vercel\n  Down surfaces     : Northflank\n  Count unavailable : Streamlit, GitHub Pages",
   "history": [
-    {
-      "generated_at": "2026-08-05T04:23:06Z",
-      "overall": "unhealthy",
-      "exit_code": 1,
-      "latest_db_reference": 1335585,
-      "verdicts": {
-        "Vercel": "LATEST",
-        "Northflank": "DOWN",
-        "Streamlit": "UP (auth)",
-        "GitHub Pages": "UP (static)"
-      }
-    },
     {
       "generated_at": "2026-08-05T08:36:42Z",
       "overall": "healthy",
@@ -418,7 +407,19 @@
         "Streamlit": "UP (auth)",
         "GitHub Pages": "UP (static)"
       }
+    },
+    {
+      "generated_at": "2026-12-18T21:43:11Z",
+      "overall": "unhealthy",
+      "exit_code": 1,
+      "latest_db_reference": 2042685,
+      "verdicts": {
+        "Vercel": "LATEST",
+        "Northflank": "DOWN",
+        "Streamlit": "UP (auth)",
+        "GitHub Pages": "UP (static)"
+      }
     }
   ],
-  "signature": "ae7c3b4a36d92325"
+  "signature": "faf212f28a0c9405"
 }
