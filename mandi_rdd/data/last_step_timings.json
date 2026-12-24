@@ -1,15 +1,15 @@
 {
   "steps": {
     "historical_backfill": 0.0,
-    "fetch_prices": 23.85,
-    "upsert_prices": 18.11,
-    "prices_varietywise": 0.04,
-    "backfill_state": 2.2
+    "fetch_prices": 21.69,
+    "upsert_prices": 31.82,
+    "prices_varietywise": 0.02,
+    "backfill_state": 2.32
   },
   "rows_fetched": {
     "fetch_prices": 10000
   },
   "rows_new": {
-    "fetch_prices": 9879
+    "fetch_prices": 4363
   }
 }

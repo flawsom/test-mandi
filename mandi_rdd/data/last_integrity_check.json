@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-24T11:53:10.121351+00:00",
+  "run_utc": "2026-12-24T19:10:05.511129+00:00",
   "overall": "warn",
   "checks": {
     "connectivity": {
@@ -8,7 +8,7 @@
     },
     "min_commodities": {
       "status": "ok",
-      "message": "442 distinct commodities"
+      "message": "443 distinct commodities"
     },
     "min_districts": {
       "status": "ok",
@@ -16,14 +16,14 @@
     },
     "row_count": {
       "status": "ok",
-      "message": "2,126,993 price rows across 442 commodities, 36 states",
+      "message": "2,131,356 price rows across 443 commodities, 36 states",
       "extras": {
-        "n_prices": 2126993
+        "n_prices": 2131356
       }
     },
     "row_count_drift": {
       "status": "ok",
-      "message": "Row count grew 0.5% (2,117,114 -> 2,126,993)"
+      "message": "Row count grew 0.2% (2,126,993 -> 2,131,356)"
     },
     "date_sanity": {
       "status": "ok",
