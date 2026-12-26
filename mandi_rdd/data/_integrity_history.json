@@ -1,58 +1,5 @@
 [
   {
-    "run_utc": "2026-09-24T05:14:14.195771+00:00",
-    "overall": "warn",
-    "checks": {
-      "connectivity": {
-        "status": "ok",
-        "message": "Connected. Tables: 10"
-      },
-      "min_commodities": {
-        "status": "ok",
-        "message": "420 distinct commodities"
-      },
-      "min_districts": {
-        "status": "ok",
-        "message": "667 distinct districts"
-      },
-      "row_count": {
-        "status": "ok",
-        "message": "1,968,793 price rows across 420 commodities, 36 states",
-        "extras": {
-          "n_prices": 1968793
-        }
-      },
-      "row_count_drift": {
-        "status": "ok",
-        "message": "Row count grew 0.3% (1,962,239 -> 1,968,793)"
-      },
-      "date_sanity": {
-        "status": "ok",
-        "message": "Data range: 1994-01-15 \u2192 2026-09-24 (0:00:00 days old)"
-      },
-      "forecast_mape": {
-        "status": "warn",
-        "message": "No NaN/Inf. 22 valid, 2 noisy: Garlic, Wheat"
-      },
-      "rdd_sanity": {
-        "status": "ok",
-        "message": "All 33 RDD results within bounds and valid"
-      },
-      "rainfall": {
-        "status": "ok",
-        "message": "2278 records, 34 sub-divisions, 2021\u20132026"
-      },
-      "ndvi": {
-        "status": "ok",
-        "message": "3663 records across 605 districts"
-      }
-    },
-    "alerts": [
-      "[WARN] forecast_mape: No NaN/Inf. 22 valid, 2 noisy: Garlic, Wheat"
-    ],
-    "summary": "All passed with 1 warning(s), 9 checks ok"
-  },
-  {
     "run_utc": "2026-09-24T10:25:19.742314+00:00",
     "overall": "warn",
     "checks": {
@@ -2622,6 +2569,59 @@
       "row_count_drift": {
         "status": "ok",
         "message": "Row count grew 0.1% (2,158,419 -> 2,160,303)"
+      },
+      "date_sanity": {
+        "status": "ok",
+        "message": "Data range: 1994-01-15 \u2192 2026-12-26 (0:00:00 days old)"
+      },
+      "forecast_mape": {
+        "status": "warn",
+        "message": "No NaN/Inf. 22 valid, 2 noisy: Garlic, Wheat"
+      },
+      "rdd_sanity": {
+        "status": "ok",
+        "message": "All 33 RDD results within bounds and valid"
+      },
+      "rainfall": {
+        "status": "ok",
+        "message": "2278 records, 34 sub-divisions, 2021\u20132026"
+      },
+      "ndvi": {
+        "status": "ok",
+        "message": "3663 records across 605 districts"
+      }
+    },
+    "alerts": [
+      "[WARN] forecast_mape: No NaN/Inf. 22 valid, 2 noisy: Garlic, Wheat"
+    ],
+    "summary": "All passed with 1 warning(s), 9 checks ok"
+  },
+  {
+    "run_utc": "2026-12-26T23:56:51.636144+00:00",
+    "overall": "warn",
+    "checks": {
+      "connectivity": {
+        "status": "ok",
+        "message": "Connected. Tables: 10"
+      },
+      "min_commodities": {
+        "status": "ok",
+        "message": "443 distinct commodities"
+      },
+      "min_districts": {
+        "status": "ok",
+        "message": "689 distinct districts"
+      },
+      "row_count": {
+        "status": "ok",
+        "message": "2,161,036 price rows across 443 commodities, 36 states",
+        "extras": {
+          "n_prices": 2161036
+        }
+      },
+      "row_count_drift": {
+        "status": "ok",
+        "message": "Row count grew 0.0% (2,160,303 -> 2,161,036)"
       },
       "date_sanity": {
         "status": "ok",
