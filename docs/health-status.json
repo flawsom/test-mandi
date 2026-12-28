@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-27T21:56:12Z",
+  "generated_at": "2026-12-28T05:02:19Z",
   "overall": "unhealthy",
   "exit_code": 1,
   "min_prices": 1000000,
-  "latest_db_reference": 2170461,
+  "latest_db_reference": 2170683,
   "serving_latest": [
     "Vercel"
   ],
@@ -19,10 +19,10 @@
   "surfaces": {
     "Vercel": {
       "verdict": "LATEST",
-      "n_prices": 2170461,
+      "n_prices": 2170683,
       "http_status": 200,
       "kind": "api",
-      "note": "matches latest DB (2,170,461 rows)",
+      "note": "matches latest DB (2,170,683 rows)",
       "url": "https://test-mandi.vercel.app/health",
       "attempts": 1,
       "retried": false
@@ -58,7 +58,7 @@
       "retried": false
     }
   },
-  "table": "  Surface        | Verdict       |    n_prices | Notes\n  ---------------+---------------+-------------+-----------------------------\n  Vercel         | LATEST        |   2,170,461 | matches latest DB (2,170,461 rows)\n  Northflank     | DOWN          |           - | HTTP 503: Service Unavailable (after 3 attempts) [retried 3x]\n  Streamlit      | UP (auth)     |           - | auth redirect \u2014 count unavailable\n  GitHub Pages   | UP (static)   |           - | HTTP 200 \u2014 no JSON count expected\n\n  Latest DB reference: 2,170,461 rows\n  Serving latest DB : Vercel\n  Down surfaces     : Northflank\n  Count unavailable : Streamlit, GitHub Pages",
+  "table": "  Surface        | Verdict       |    n_prices | Notes\n  ---------------+---------------+-------------+-----------------------------\n  Vercel         | LATEST        |   2,170,683 | matches latest DB (2,170,683 rows)\n  Northflank     | DOWN          |           - | HTTP 503: Service Unavailable (after 3 attempts) [retried 3x]\n  Streamlit      | UP (auth)     |           - | auth redirect \u2014 count unavailable\n  GitHub Pages   | UP (static)   |           - | HTTP 200 \u2014 no JSON count expected\n\n  Latest DB reference: 2,170,683 rows\n  Serving latest DB : Vercel\n  Down surfaces     : Northflank\n  Count unavailable : Streamlit, GitHub Pages",
   "history": [
     {
       "generated_at": "2026-08-05T19:35:15Z",
@@ -421,5 +421,5 @@
       }
     }
   ],
-  "signature": "86bd00e33af163e4"
+  "signature": "f9687107aa0f2545"
 }
