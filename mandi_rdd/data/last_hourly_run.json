@@ -1,7 +1,7 @@
 {
-  "last_run_utc": "2026-12-31T07:18:48.823009+00:00",
-  "outcome": "failure",
-  "new_price_rows": 0,
-  "duration_s": 682.1,
-  "error": "The read operation timed out"
+  "last_run_utc": "2026-12-31T15:40:30.973465+00:00",
+  "outcome": "success",
+  "new_price_rows": 9999,
+  "duration_s": 64.6,
+  "error": null
 }
